@@ -1,0 +1,1 @@
+{"1":{"name":"gowtham","rollNo":"1","attendance":[{"date":"2025-12-07","present":true}],"courses":[]},"2":{"name":"dk","rollNo":"2","attendance":[{"date":"2025-12-07","present":true},{"date":"2025-12-07","present":false}],"courses":[{"name":"ajc","credit":3.0,"gradePoint":10.0,"semester":3}]}}
